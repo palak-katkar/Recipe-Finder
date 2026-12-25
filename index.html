@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BiteBloom | Discover, Cook & Enjoy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Bite<span>Bloom</span>
+        </div>
+
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#explore">Explore Recipes</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#explore" class="search-btn">Find Recipes</a>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">DISCOVER • COOK • ENJOY</p>
+
+            <h1>
+                Find Your Next <br>
+                <span>Favourite Recipe</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore delicious recipes from around the world.
+                Find inspiration and bring something special to your table.
+            </p>
+
+            <div class="hero-search">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for recipes..."
+                >
+
+                <button id="searchButton">Search</button>
+
+            </div>
+
+            <p class="hero-note">
+                Discover something delicious today!
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                alt="Delicious food"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+
+            <p>EXPLORE BY CATEGORY</p>
+
+            <h2>What are you craving today?</h2>
+
+        </div>
+
+        <div class="category-container">
+
+            <button class="category-card" data-category="Vegetarian">
+                <span class="category-icon">🥗</span>
+                <h3>Vegetarian</h3>
+            </button>
+
+            <button class="category-card" data-category="Chicken">
+                <span class="category-icon">🍗</span>
+                <h3>Chicken</h3>
+            </button>
+
+            <button class="category-card" data-category="Seafood">
+                <span class="category-icon">🍤</span>
+                <h3>Seafood</h3>
+            </button>
+
+            <button class="category-card" data-category="Dessert">
+                <span class="category-icon">🍰</span>
+                <h3>Desserts</h3>
+            </button>
+
+            <button class="category-card" data-category="Pasta">
+                <span class="category-icon">🍝</span>
+                <h3>Pasta</h3>
+            </button>
+
+            <button class="category-card" data-category="Starter">
+                <span class="category-icon">🥪</span>
+                <h3>Starters</h3>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Popular Recipes Section -->
+
+    <section class="recipes" id="explore">
+
+        <div class="recipes-heading">
+
+            <div>
+                <p>HANDPICKED FOR YOU</p>
+                <h2 id="resultsTitle">Popular Recipes</h2>
+            </div>
+
+            <button id="showPopular">Show Popular</button>
+
+        </div>
+
+        <div class="recipe-container" id="recipeContainer">
+
+            <p class="loading-text">Loading delicious recipes...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <p>OUR STORY</p>
+
+        <h2>Good Food Brings Everyone Together.</h2>
+
+        <p>
+            Discover recipes, explore different cuisines and find
+            inspiration for your next delicious meal.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Recipe<span>Finder.</span></h3>
+
+        <p>Discover • Cook • Enjoy</p>
+
+        <p>© 2026 Recipe Finder. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
